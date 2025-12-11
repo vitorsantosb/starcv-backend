@@ -141,3 +141,6 @@ vite.config.ts.timestamp-*
 mongo-keyfile
 /src/services/migration/dungeons_and_dragons/
 docs/5tools.js
+
+# Uploads directory
+uploads/

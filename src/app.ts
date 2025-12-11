@@ -25,7 +25,7 @@ app.use(bodyParser.urlencoded({
 	parameterLimit: 50000
 }));
 
-app.use('/user', userController);
+app.use('/v1/user', userController);
 
 app.use((_req: Request, res: Response, next: NextFunction): void => {
 	res.header('Access-Control-Allow-Origin', ['*']);

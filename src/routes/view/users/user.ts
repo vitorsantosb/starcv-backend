@@ -10,6 +10,9 @@ export const userController = {
   },
   me: (req: Request, res: Response) => {
     return userViewerFunctions.GetUserData(req, res);
+  },
+  uploadResume: (req: Request, res: Response) => {
+    return userViewerFunctions.userUploadResume(req, res);
   }
 };
 

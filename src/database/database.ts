@@ -1,5 +1,7 @@
 import {MongoClient, Collection, Db, Document} from 'mongodb';
 import {IUser} from '@models/user.model';
+import {IAnalysisReport} from '@models/analysis-report.model';
+import {IStarLevelConfig} from '@models/star-level-config.model';
 
 require('dotenv').config();
 
@@ -23,11 +25,15 @@ const database: IDatabase = {
 
 interface ICollections {
   users: Collection<IUser>;
+  analysis_reports: Collection<IAnalysisReport>;
+  star_levels_config: Collection<IStarLevelConfig>;
 }
 
 async function mountCollections(db: Db): Promise<ICollections> {
   return {
     users: db.collection('users'),
+    analysis_reports: db.collection('analysis_reports'),
+    star_levels_config: db.collection('star_levels_config'),
   };
 }
 
